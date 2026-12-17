@@ -35,6 +35,7 @@ Select the specific frame while generating code using Anima plugin.
 
 ## CODE:
 Page 1:
+```
 <!DOCTYPE html>
 <html>
 <head>
@@ -52,8 +53,10 @@ Page 1:
 <div class="text-wrapper-2" >Enter Password</div></div>
 </body>
 </html>
+```
 
 Page 2:
+```
 <!DOCTYPE html>
 <html>
 <head>
@@ -68,8 +71,10 @@ Page 2:
 <img class="img" src="img/image-4.png" /></div>
 </body>
 </html>
+```
 
 Page 3:
+```
 <!DOCTYPE html>
 <html>
 <head>
@@ -84,6 +89,7 @@ Page 3:
 <img class="img" src="img/image-6.png" /></div>
 </body>
 </html>
+```
 
 ## OUTPUT:
 <img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/0cd59dd0-3a99-4f59-972d-73ee2018b481" />
